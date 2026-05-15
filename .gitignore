@@ -1,0 +1,28 @@
+@"
+# Visual Studio
+.vs/
+*.user
+*.suo
+
+# .NET
+bin/
+obj/
+*.dll
+*.pdb
+*.cache
+
+# Node.js
+node_modules/
+dist/
+
+# Docker
+*.log
+
+# IDE
+.idea/
+.vscode/
+
+# OS
+Thumbs.db
+Desktop.ini
+"@ | Out-File -Encoding utf8 .gitignore
